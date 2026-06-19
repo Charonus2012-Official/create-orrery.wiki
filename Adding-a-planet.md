@@ -56,14 +56,14 @@ The filename doesn't need to match the planet name, but it's good practice. On e
   "computing_cost": 600,
   "engine_constant": 12.0,
   "sun_multiplier": 0.3,
-  "has_sky": true,
-  "can_see_sky_at_day": true,
   "has_weather": false,
   "seed_offset": 5,
   "is_in_orbit": true,
   "wind_multiplier": 0.0,
+  "has_sky": true,
   "sky": {
     "has_stars": true,
+    "can_see_sky_at_day": true,
     "star_brightness": 0.9,
     "sun_brightness": 0.5
   }
@@ -83,13 +83,13 @@ The filename doesn't need to match the planet name, but it's good practice. On e
 | `computing_cost` | int | Computing cost for rocket navigation/landing on this planet. |
 | `engine_constant` | double | Engine performance constant for rocket travel calculations. |
 | `sun_multiplier` | float | Northstar's internal sun-strength multiplier (affects solar panel output, etc.) — distinct from the sky renderer's `sun_brightness`. |
-| `has_sky` | bool | Whether Orrery's custom sky renderer applies to this dimension at all. |
-| `can_see_sky_at_day` | bool | Whether the sky is visible during the day cycle. |
 | `has_weather` | bool | Whether rain/snow weather can occur. |
 | `seed_offset` | long | Offset applied to the world seed for this dimension's terrain generation, so it differs from other planets sharing the same base seed. |
 | `is_in_orbit` | bool | Marks the dimension as an orbit-type location for Northstar's systems. |
 | `wind_multiplier` | float | Scales wind-related effects (if applicable). |
+| `has_sky` | bool | Whether Orrery's custom sky renderer applies to this dimension at all. |
 | `sky.has_stars` | bool | Whether stars render in the custom sky. |
+| `skycan_see_sky_at_day` | bool | Whether the sky is visible during the day cycle. |
 | `sky.star_brightness` | float | Base star brightness (combined with the in-game day/night cycle — see note below). |
 | `sky.sun_brightness` | float | Brightness multiplier for the rendered sun disc. Lower values suit planets far from the Sun. |
  
