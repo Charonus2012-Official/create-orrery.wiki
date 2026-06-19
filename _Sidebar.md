@@ -7,7 +7,7 @@
 ## 🚀 For Players
 Discover new horizons and learn how to survive the elements in the outer solar system.
 
-### 🪐 Dimensions
+### 🪐 Celestial Bodies
 * [[Pluto]]
 * [[Eris]]
 
