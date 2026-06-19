@@ -13,7 +13,6 @@ Discover new horizons and learn how to survive the elements in the outer solar s
 
 ### 🛠️ Gear & Mechanics
 * [[Ores and Tools]]
-* [[Survival Tips]]
 
 ---
 
