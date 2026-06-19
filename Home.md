@@ -13,7 +13,7 @@ Orrery currently adds **Eris**, a distant dwarf planet with:
 
 - A pitch-black, star-filled sky with a faint, distant Sun
 - Extremely low gravity (~0.084g)
-- A surface of moon sand over stone
+- A surface of sand over stone
 - Its own ore deposits: copper, zinc, tungsten, titanium, and glowstone
 - AE2 meteorites, with all unrelated structures disabled
 
@@ -21,7 +21,7 @@ And **Pluto**, you know this one:
 - Very low gravity (~0.063g)
 - No oxygen — life support required
 - Custom sky: stars always visible, Sun reduced to a bright point of light
-- Surface of snow and pluto sand over stone
+- Surface of snow, ice and pluto sand over stone
 - Full ore set with overlay textures shared with Northstar
 - Fixes the Northstar Pluto Telescope bug.
 
