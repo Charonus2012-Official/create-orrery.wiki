@@ -11,10 +11,6 @@ Eris has no breathable atmosphere, so Northstar's **Atmospheric Concentrator** w
 3. Pipe the oxygen into a sealed structure using an **Oxygen Filler**
 4. Maintain the sealed environment with an **Oxygen Sealer**
 
-### Getting water on Eris
-
-There's no water or ice on Eris, just bring your own.
-
 ## Fall damage
 
 Because Eris's gravity is so low, you can survive much longer falls than on Earth. Fall damage scales with gravity — a fall that would seriously hurt you on Earth might be completely safe on Eris. That said, very tall drops can still cause damage, so don't get overconfident around deep meteorite craters.
