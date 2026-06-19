@@ -6,7 +6,7 @@ Eris is one of the most distant known dwarf planets in our solar system, far out
 
 ### The sky
 
-Eris has no atmosphere, so the sky is completely black with stars visible at all times. The Sun appears as a small, dim disc — at this distance, it's barely brighter than the brightest stars around it. Don't expect blue skies or clouds; there aren't any.
+Eris has no atmosphere, so the sky is completely black with stars and other planets visible at all times. The Sun appears as a small, dim disc — at this distance, it's barely brighter than the brightest stars around it. Don't expect blue skies or clouds; there aren't any.
 
 ### Gravity
 
