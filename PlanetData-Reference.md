@@ -4,24 +4,23 @@ This page is the complete field reference for `PlanetData` JSON files, loaded fr
  
 ## Top-level fields
  
-| Field | Type | Required | Description |
-|---|---|---|---|
-| `dimension` | string (resource key) | Yes | The dimension this planet corresponds to, e.g. `"orrery:eris"`. Must match an existing dimension definition. |
-| `planet_name` | string | Yes | Internal identifier used by Northstar's planet-name lookups (rocket destinations, etc.). |
-| `gravity` | double | Yes | Surface gravity as a multiple of Earth's gravity. `1.0` = Earth-normal, `0.084` = Eris (~8.4%). Also drives fall damage scaling — see below. |
-| `has_oxygen` | boolean | Yes | Whether the planet has a breathable atmosphere. |
-| `temperature` | int | Yes | Surface temperature value, consumed by Northstar's temperature systems. |
-| `atmosphere_cost` | int | Yes | Cost value for atmosphere-related Northstar mechanics. |
-| `computing_cost` | int | Yes | Computing cost for navigating/landing on this planet. |
-| `engine_constant` | double | Yes | Engine performance constant used in rocket travel calculations. |
-| `sun_multiplier` | float | Yes | Northstar's internal sun-strength multiplier (e.g. solar panel output). Distinct from `sky.sun_brightness`. |
-| `has_sky` | boolean | Yes | Whether Orrery's custom sky renderer (`PlanetSkyMixin`) handles this dimension's sky at all. If `false`, vanilla sky rendering applies. |
-| `can_see_sky_at_day` | boolean | Yes | Whether the sky is visible during the in-game day cycle. |
-| `has_weather` | boolean | Yes | Whether rain/snow weather can occur on this planet. |
-| `seed_offset` | long | Yes | Offset applied to the world seed for this dimension's terrain generation. Ensures different planets sharing a base seed don't generate identical terrain. |
-| `is_in_orbit` | boolean | Yes | Marks this dimension as an orbit-type location for Northstar's systems (as opposed to a surface). |
-| `wind_multiplier` | float | Yes | Scales wind-related effects, where applicable. |
-| `sky` | object | Yes if `has_sky` is `true` | Nested object describing sky rendering — see below. |
+| Field                | Type                  | Required                   | Description                                                                                                                                               |
+| -------------------- | --------------------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `dimension`          | string (resource key) | Yes                        | The dimension this planet corresponds to, e.g. `"orrery:eris"`. Must match an existing dimension definition.                                              |
+| `planet_name`        | string                | Yes                        | Internal identifier used by Northstar's planet-name lookups (rocket destinations, etc.).                                                                  |
+| `gravity`            | double                | Yes                        | Surface gravity as a multiple of Earth's gravity. `1.0` = Earth-normal, `0.084` = Eris (~8.4%). Also drives fall damage scaling — see below.              |
+| `has_oxygen`         | boolean               | Yes                        | Whether the planet has a breathable atmosphere.                                                                                                           |
+| `temperature`        | int                   | Yes                        | Surface temperature value, consumed by Northstar's temperature systems.                                                                                   |
+| `atmosphere_cost`    | int                   | Yes                        | Cost value for atmosphere-related Northstar mechanics.                                                                                                    |
+| `computing_cost`     | int                   | Yes                        | Computing cost for navigating/landing on this planet.                                                                                                     |
+| `engine_constant`    | double                | Yes                        | Engine performance constant used in rocket travel calculations.                                                                                           |
+| `sun_multiplier`     | float                 | Yes                        | Northstar's internal sun-strength multiplier (e.g. solar panel output). Distinct from `sky.sun_brightness`.                                               |
+| `has_sky`            | boolean               | Yes                        | Whether Orrery's custom sky renderer (`PlanetSkyMixin`) handles this dimension's sky at all. If `false`, vanilla sky rendering applies.                   |
+| `has_weather`        | boolean               | Yes                        | Whether rain/snow weather can occur on this planet.                                                                                                       |
+| `seed_offset`        | long                  | Yes                        | Offset applied to the world seed for this dimension's terrain generation. Ensures different planets sharing a base seed don't generate identical terrain. |
+| `is_in_orbit`        | boolean               | Yes                        | Marks this dimension as an orbit-type location for Northstar's systems (as opposed to a surface).                                                         |
+| `wind_multiplier`    | float                 | Yes                        | Scales wind-related effects, where applicable.                                                                                                            |
+| `sky`                | object                | Yes if `has_sky` is `true` | Nested object describing sky rendering — see below.                                                                                                       |
  
 ## `sky` object fields
  
@@ -94,14 +93,13 @@ Common parse failures:
   "computing_cost": 900,
   "engine_constant": 15.0,
   "sun_multiplier": 0.0,
-  "has_sky": true,
-  "can_see_sky_at_day": true,
   "has_weather": false,
   "seed_offset": 9,
-  "is_in_orbit": true,
   "wind_multiplier": 0.0,
+  "has_sky": true,
   "sky": {
     "has_stars": true,
+    "can_see_sky_at_day": true,
     "star_brightness": 1.0,
     "sun_brightness": 0.6
   }

@@ -58,7 +58,6 @@ The filename doesn't need to match the planet name, but it's good practice. On e
   "sun_multiplier": 0.3,
   "has_weather": false,
   "seed_offset": 5,
-  "is_in_orbit": true,
   "wind_multiplier": 0.0,
   "has_sky": true,
   "sky": {
@@ -72,26 +71,25 @@ The filename doesn't need to match the planet name, but it's good practice. On e
  
 ### Field reference
  
-| Field | Type | Description |
-|---|---|---|
-| `dimension` | string | The dimension key, e.g. `"orrery:ceres"`. Must match your dimension JSON's location. |
-| `planet_name` | string | Internal name used by Northstar's planet lookups (e.g. for rocket destination selection). |
-| `gravity` | double | Surface gravity as a fraction of Earth's (1.0 = normal). Drives both Northstar's gravity mechanics and Orrery's fall damage scaling. |
-| `has_oxygen` | bool | Whether the planet has a breathable atmosphere. |
-| `temperature` | int | Surface temperature, used by Northstar's temperature systems. |
-| `atmosphere_cost` | int | Resource cost for atmosphere-related mechanics (e.g. atmospheric concentrator). |
-| `computing_cost` | int | Computing cost for rocket navigation/landing on this planet. |
-| `engine_constant` | double | Engine performance constant for rocket travel calculations. |
-| `sun_multiplier` | float | Northstar's internal sun-strength multiplier (affects solar panel output, etc.) — distinct from the sky renderer's `sun_brightness`. |
-| `has_weather` | bool | Whether rain/snow weather can occur. |
-| `seed_offset` | long | Offset applied to the world seed for this dimension's terrain generation, so it differs from other planets sharing the same base seed. |
-| `is_in_orbit` | bool | Marks the dimension as an orbit-type location for Northstar's systems. |
-| `wind_multiplier` | float | Scales wind-related effects (if applicable). |
-| `has_sky` | bool | Whether Orrery's custom sky renderer applies to this dimension at all. |
-| `sky.has_stars` | bool | Whether stars render in the custom sky. |
-| `skycan_see_sky_at_day` | bool | Whether the sky is visible during the day cycle. |
-| `sky.star_brightness` | float | Base star brightness (combined with the in-game day/night cycle — see note below). |
-| `sky.sun_brightness` | float | Brightness multiplier for the rendered sun disc. Lower values suit planets far from the Sun. |
+| Field                   | Type   | Description                                                                                                                            |
+| ----------------------- | ------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dimension`             | string | The dimension key, e.g. `"orrery:ceres"`. Must match your dimension JSON's location.                                                   |
+| `planet_name`           | string | Internal name used by Northstar's planet lookups (e.g. for rocket destination selection).                                              |
+| `gravity`               | double | Surface gravity as a fraction of Earth's (1.0 = normal). Drives both Northstar's gravity mechanics and Orrery's fall damage scaling.   |
+| `has_oxygen`            | bool   | Whether the planet has a breathable atmosphere.                                                                                        |
+| `temperature`           | int    | Surface temperature, used by Northstar's temperature systems.                                                                          |
+| `atmosphere_cost`       | int    | Resource cost for atmosphere-related mechanics (e.g. atmospheric concentrator).                                                        |
+| `computing_cost`        | int    | Computing cost for rocket navigation/landing on this planet.                                                                           |
+| `engine_constant`       | double | Engine performance constant for rocket travel calculations.                                                                            |
+| `sun_multiplier`        | float  | Northstar's internal sun-strength multiplier (affects solar panel output, etc.) — distinct from the sky renderer's `sun_brightness`.   |
+| `has_weather`           | bool   | Whether rain/snow weather can occur.                                                                                                   |
+| `seed_offset`           | long   | Offset applied to the world seed for this dimension's terrain generation, so it differs from other planets sharing the same base seed. |
+| `wind_multiplier`       | float  | Scales wind-related effects (if applicable).                                                                                           |
+| `has_sky`               | bool   | Whether Orrery's custom sky renderer applies to this dimension at all.                                                                 |
+| `sky.has_stars`         | bool   | Whether stars render in the custom sky.                                                                                                |
+| `skycan_see_sky_at_day` | bool   | Whether the sky is visible during the day cycle.                                                                                       |
+| `sky.star_brightness`   | float  | Base star brightness (combined with the in-game day/night cycle — see note below).                                                     |
+| `sky.sun_brightness`    | float  | Brightness multiplier for the rendered sun disc. Lower values suit planets far from the Sun.                                           |
  
 A note on `sky.star_brightness`: the actual rendered brightness is `star_brightness - (vanillaStarBrightness * 0.5)`, where `vanillaStarBrightness` follows the normal day/night cycle. This means stars are brightest during the in-game "day" and dim slightly at "night" — intentionally inverted from an Earth-like sky, since on an airless world stars are always visible regardless of the sun's position.
  
